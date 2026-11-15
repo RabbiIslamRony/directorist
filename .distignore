@@ -61,3 +61,7 @@
 /.documentation
 /CLAUDE.md
 /AGENTS.md
+
+# Generated/debug metadata
+*.map
+**/.DS_Store

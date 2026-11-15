@@ -61,6 +61,9 @@ module.exports = {
 					{
 						delete: [
 							'./__build/directorist/directorist/assets/src',
+							// Source maps and local filesystem metadata are not runtime assets.
+							'./__build/directorist/directorist/**/*.map',
+							'./__build/directorist/directorist/**/.DS_Store',
 						],
 					},
 					// Restore the browser-ready MCP source after pruning other sources.

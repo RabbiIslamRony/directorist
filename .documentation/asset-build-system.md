@@ -24,8 +24,9 @@ This is the legacy build system, responsible for handling Vue.js-based JavaScrip
 
 1. Copies `assets/`, `blocks/`, `languages/`, `includes/`, `templates/`, `views/`, and all root `.php`/`.txt` files into `__build/directorist/directorist/`
 2. Deletes the `assets/src` directory from the copy (strips source files from the release)
-3. Archives the folder to `__build/directorist.zip`
-4. Cleans up the intermediate `__build/directorist/` directory
+3. Removes source maps and local `.DS_Store` metadata before archiving
+4. Archives the folder to `__build/directorist.zip`
+5. Cleans up the intermediate `__build/directorist/` directory
 
 ---
 
